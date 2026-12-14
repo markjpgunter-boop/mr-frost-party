@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mr Frost">
+<meta name="format-detection" content="telephone=no">
+<meta name="robots" content="noindex, nofollow">
+<title>Christmas party: Mr Frost</title>
+<link rel="apple-touch-icon" href="pics/icon-180.png?v=2026-12-14-mf1">
+<link rel="icon" href="pics/icon-180.png?v=2026-12-14-mf1">
+<link rel="stylesheet" href="css/party.css?v=2026-12-14-mf1">
+</head>
+<body data-theme="christmas">
+
+<div id="app">
+  <!-- START: the game's options and Play -->
+  <section id="scr-start" class="screen active">
+    <header class="bar">
+      <h1>Christmas party: Mr Frost</h1>
+    </header>
+    <div class="scroll"><div id="st-box" class="panel st-box"></div></div>
+  </section>
+
+  <!-- GAME: top bar + stage that the game draws into -->
+  <section id="scr-game" class="screen">
+    <div class="gbar">
+      <button class="gbtn" id="g-exit" aria-label="Back to the start">✕</button>
+      <div class="gtitle"><b id="g-name"></b><small id="g-set"></small></div>
+      <div class="gstat" id="g-progress"></div>
+      <div class="gstat" id="g-score" hidden></div>
+      <button class="gbtn" id="g-sound" aria-label="Sound on or off">🔊</button>
+      <button class="gbtn" id="g-full" aria-label="Full screen">⛶</button>
+    </div>
+    <div id="stage" class="stage"></div>
+  </section>
+
+  <!-- END -->
+  <section id="scr-end" class="screen">
+    <div class="scroll"><div id="end-box" class="panel end-box"></div></div>
+    <div id="confetti"></div>
+  </section>
+</div>
+
+<div id="toast"></div>
+
+<script>const BUILD = '2026-12-14-mf1';</script>
+<script src="js/core/utilities.js?v=2026-12-14-mf1"></script>
+<script src="js/core/helpers.js?v=2026-12-14-mf1"></script>
+<script src="js/core/options.js?v=2026-12-14-mf1"></script>
+<script src="js/core/sound-speech.js?v=2026-12-14-mf1"></script>
+<script src="js/core/game-fx.js?v=2026-12-14-mf1"></script>
+<script src="js/core/runner.js?v=2026-12-14-mf1"></script>
+<script src="js/games/party-cards.js?v=2026-12-14-mf1"></script>
+<script src="js/games/voices.js?v=2026-12-14-mf1"></script>
+<script src="js/games/mr-frost.js?v=2026-12-14-mf1"></script>
+<script src="js/games/frost-party.js?v=2026-12-14-mf1"></script>
+<script src="js/start.js?v=2026-12-14-mf1"></script>
+</body>
+</html>
